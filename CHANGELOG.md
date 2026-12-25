@@ -1,70 +1,74 @@
 # Changelog
 
-Todas as mudanças importantes do Garimpo. O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
-e as versões seguem o [Versionamento Semântico](https://semver.org/lang/pt-BR/): `MAJOR.MINOR.PATCH`.
+All notable changes to Garimpo. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+and versions follow [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH`.
 
-Ao publicar uma versão, o texto da seção dela vira as notas da release no GitHub.
+When a version is published, the text of its section becomes the release notes on GitHub.
 
-## [Não lançado]
+## [Unreleased]
 
-### Novidades
-- Tela de boas-vindas: diga 3 artistas de que você gosta e receba recomendações na hora, sem conta.
-- Last.fm só com o nome de usuário, quando o app vem com a chave de API embutida.
-- Selo **Novo** nos artistas nunca recomendados antes, e filtro **Pouco conhecidos** (menos de
-  50 mil fãs no Deezer) para garimpar fundo.
-- Botão **Não curti**: o artista sai das recomendações de vez, com "Desfazer" e lista para restaurar.
-- **Ouvir em sequência**: uma prévia de 30 segundos de cada artista da lista, uma depois da outra.
-- Barra de progresso e cartões de carregamento no Garimpar, e notificação quando termina em segundo plano.
-- Atalhos de teclado: `/` busca, `1`–`3` abas, `Espaço` pausa, `N` próximo, `Esc` limpa a busca.
-- Atualização automática no Windows e no AppImage ("Reiniciar e atualizar").
-- Pacote para o AUR (Arch Linux).
+### Added
+- Welcome screen: name 3 artists you like and get recommendations right away, with no account.
+- Last.fm with only your username, when the app ships with a built-in API key.
+- **Novo** (New) badge on artists never recommended before, and a **Pouco conhecidos** (Lesser known)
+  filter (fewer than 50,000 fans on Deezer) for digging deeper.
+- **Não curti** (Not for me) button: removes the artist from the recommendations for good, with
+  **Desfazer** (Undo) and a list to restore from.
+- **Ouvir em sequência** (Play in sequence): a 30-second preview of each artist in the list, one after
+  the other.
+- Progress bar and loading cards while **Garimpar** (Dig) runs, and a notification when it finishes in
+  the background.
+- Keyboard shortcuts: `/` search, `1`–`3` tabs, `Space` pause, `N` next, `Esc` clear the search.
+- Automatic updates on Windows and AppImage (**Reiniciar e atualizar**, Restart and update).
+- AUR package (Arch Linux).
 
-### Correções
-- A Curadoria agora tem grupos também quando você usa só a lista de artistas.
+### Fixed
+- **Curadoria** (Curation) now has groups even when you only use the artist list.
 
-### Por dentro
-- 41 testes automáticos rodando no GitHub a cada envio; a release só sai se passarem.
-- README em inglês e capturas de tela atualizadas.
+### Internal
+- 41 automated tests running on GitHub on every push; a release only goes out if they pass.
+- English README and updated screenshots.
 
 ## [1.3.0] - 2026-11-17
 
-### Novidades
-- Aparência: modo Sistema, Claro ou Escuro, e temas de cores (Garimpo, Tokyo Night, Dracula,
-  Catppuccin, Nord, Gruvbox, Solarized, Rosé Pine e One Dark/Light), todos com versão clara e escura.
-- Instalador para Linux (AppImage), além do de Windows.
+### Added
+- Appearance: System, Light or Dark mode, and color themes (Garimpo, Tokyo Night, Dracula,
+  Catppuccin, Nord, Gruvbox, Solarized, Rosé Pine and One Dark/Light), all with a light and a dark version.
+- Linux installer (AppImage), in addition to the Windows one.
 
-### Correções
-- As chaves e logins não se perdem mais: a configuração é gravada de forma segura, com cópia de
-  segurança, e o login do Spotify não é apagado quando o chaveiro do sistema está bloqueado.
-- Só uma janela do Garimpo abre por vez (duas cópias gravando a mesma configuração causavam perdas).
-- Sem internet, o Garimpar avisa e mantém as recomendações anteriores, em vez de apagá-las.
-- Artistas com o mesmo nome (como "Air") agora encontram o artista certo no Deezer.
-- Arquivos arrastados para a janela não são mais abertos dentro do app.
-- Mensagens de erro mais claras sem conexão.
+### Fixed
+- Keys and logins are no longer lost: the settings are saved safely, with a backup copy, and the
+  Spotify login is not deleted when the system keyring is locked.
+- Only one Garimpo window opens at a time (two copies writing the same settings caused data loss).
+- Without internet, **Garimpar** (Dig) shows a warning and keeps the previous recommendations instead
+  of deleting them.
+- Artists that share a name (like "Air") now match the right artist on Deezer.
+- Files dragged onto the window no longer open inside the app.
+- Clearer error messages when there is no connection.
 
-### Por dentro
-- Código reorganizado em camadas (`main`, `recomendacao`, `dados`, `servicos`, `comum`) e interface
-  dividida em módulos.
+### Internal
+- Code reorganized into layers (`main`, `recomendacao`, `dados`, `servicos`, `comum`) and interface
+  split into modules.
 
 ## [1.2.0] - 2026-11-17
 
-### Novidades
-- Interface nova, com barra lateral, tons quentes e títulos com serifa.
-- Aba **Salvos**: guarde artistas para ouvir depois, marque como "Já ouvi" e veja se ainda aparecem
-  nas recomendações.
-- Prévias de 30 segundos das músicas mais tocadas de cada artista (Deezer).
-- Aviso de versão nova, com verificação manual em Configurações.
-- Estatísticas de uso anônimas e opcionais, com opção de apagar o que já foi enviado.
+### Added
+- New interface, with a sidebar, warm tones and serif headings.
+- **Salvos** (Saved) tab: keep artists to listen to later, mark them **Já ouvi** (Already listened) and
+  see whether they are still recommended.
+- 30-second previews of each artist's top tracks (Deezer).
+- New version notice, with a manual check in the settings.
+- Anonymous, optional usage statistics, with an option to delete what was already sent.
 
-### Correções
-- Login do Spotify pode ser cancelado, e as chamadas de rede têm tempo limite.
+### Fixed
+- The Spotify login can be canceled, and network calls have a time limit.
 
 ## [1.0.0] - 2026-11-13
 
-### Novidades
-- Primeira versão: recomendações de artistas a partir do Spotify, do Last.fm ou de uma lista
-  manual, com a aba Curadoria organizada pelos seus grupos de gosto.
-- Instalador para Windows.
+### Added
+- First version: artist recommendations from Spotify, Last.fm or a list you type, with the
+  **Curadoria** (Curation) tab organized by your taste groups.
+- Windows installer.
 
 [1.3.0]: https://github.com/Lobbyboya/garimpo/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/Lobbyboya/garimpo/compare/v1.0.0...v1.2.0
