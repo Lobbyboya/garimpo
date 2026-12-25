@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="Garimpo: new artists from what you already play. Windows and Linux.">
+
 # Garimpo
 
 [![Tests](https://github.com/Lobbyboya/garimpo/actions/workflows/testes.yml/badge.svg)](https://github.com/Lobbyboya/garimpo/actions/workflows/testes.yml)
